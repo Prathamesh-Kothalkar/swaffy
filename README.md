@@ -1,6 +1,6 @@
 # SWAFFY Website & Platform
 
-Official web application for **SWAFFY** — a technology-driven growth, systems, and software company, and creators of **Swaffy Solar OS**.
+Official web application for **SWAFFY** ??? a technology-driven growth, systems, and software company, and creators of **Swaffy Solar OS**.
 
 ## Tech Stack
 
@@ -13,37 +13,37 @@ Official web application for **SWAFFY** — a technology-driven growth, systems,
 
 ```text
 app/
-├── api/chat/route.ts       # Website assistant API endpoint
-├── about/page.tsx          # About SWAFFY
-├── contact/page.tsx        # Contact & enquiry form
-├── services/page.tsx       # Growth, Development, Automation & AI, Business Systems
-├── solar-os/page.tsx       # Swaffy Solar OS product showcase
-├── work/page.tsx           # Legacy redirect to /solar-os
-├── layout.tsx              # Root layout, metadata, JSON-LD, ThemeProvider, SiteShell
-├── page.tsx                # Home page
-├── robots.ts               # Dynamic robots.txt
-└── sitemap.ts              # Dynamic sitemap.xml
+????????? api/chat/route.ts       # Website assistant API endpoint
+????????? about/page.tsx          # About SWAFFY
+????????? contact/page.tsx        # Contact & enquiry form
+????????? services/page.tsx       # Growth, Development, Automation & AI, Business Systems
+????????? solar-os/page.tsx       # Swaffy Solar OS product showcase
+????????? work/page.tsx           # Legacy redirect to /solar-os
+????????? layout.tsx              # Root layout, metadata, JSON-LD, ThemeProvider, SiteShell
+????????? page.tsx                # Home page
+????????? robots.ts               # Dynamic robots.txt
+????????? sitemap.ts              # Dynamic sitemap.xml
 
 components/
-├── about/                  # About page sections
-├── contact/                # Contact page form & details
-├── home/                   # Home page sections (hero, pillars, capabilities, Solar OS, workflow, CTA)
-├── services/               # Services page content
-├── solar-os/               # Solar OS page content & interactive orbit
-├── ui/                     # Shared UI primitives (badge, button, card, orbital timeline, theme toggle)
-├── conversation-modal.tsx  # Global enquiry modal
-├── footer.tsx              # Site footer
-├── header.tsx              # Site navigation header
-├── motion-reveal.tsx       # Scroll reveal animation wrapper
-├── site-shell.tsx          # Shared layout shell & conversation context
-├── swaffy-chatbot.tsx      # Interactive website assistant widget
-├── swaffy-logo.tsx         # Brand mark component
-└── theme-provider.tsx      # Theme context provider
+????????? about/                  # About page sections
+????????? contact/                # Contact page form & details
+????????? home/                   # Home page sections (hero, pillars, capabilities, Solar OS, workflow, CTA)
+????????? services/               # Services page content
+????????? solar-os/               # Solar OS page content & interactive orbit
+????????? ui/                     # Shared UI primitives (badge, button, card, orbital timeline, theme toggle)
+????????? conversation-modal.tsx  # Global enquiry modal
+????????? footer.tsx              # Site footer
+????????? header.tsx              # Site navigation header
+????????? motion-reveal.tsx       # Scroll reveal animation wrapper
+????????? site-shell.tsx          # Shared layout shell & conversation context
+????????? swaffy-chatbot.tsx      # Interactive website assistant widget
+????????? swaffy-logo.tsx         # Brand mark component
+????????? theme-provider.tsx      # Theme context provider
 
 lib/
-├── chatbot-knowledge.ts    # Knowledge base and query matching for /api/chat
-├── swaffy-data.ts          # Contact details, navigation, services, and Solar OS modules
-└── utils.ts                # Tailwind class merging helper
+????????? chatbot-knowledge.ts    # Knowledge base and query matching for /api/chat
+????????? swaffy-data.ts          # Contact details, navigation, services, and Solar OS modules
+????????? utils.ts                # Tailwind class merging helper
 ```
 
 ## Getting Started
